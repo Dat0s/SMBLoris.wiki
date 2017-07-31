@@ -1,1 +1,1 @@
-[SMBLoris](https://github.com/Dat0s/SMBLoris/wiki/SMBLoris)
+[SMBLoris](https://github.com/Dat0s/SMBLoris/wiki/SMBLoris.py)
