@@ -1,1 +1,1 @@
-Welcome to the SMBLoris wiki!
+[SMBLoris](https://github.com/Dat0s/SMBLoris/wiki/SMBLoris)
