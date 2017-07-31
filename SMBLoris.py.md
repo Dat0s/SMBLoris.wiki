@@ -12,11 +12,11 @@ t = TCP()<br>
 t.dport = 445<br>
 <br>
 for p in range (p0,p0+700):<br>
-  print p<br>
+  print (p)<br>
   t.sport = p<br>
   t.flags = "S"<br>
   <br>
-  r = srl(i/t)<br>
+  r = sr1(i/t)<br>
   rt = r[TCP]<br>
   t.ack = rt.seq + 1<br>
   t.flags = "A"<br>
